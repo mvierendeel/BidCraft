@@ -19,3 +19,7 @@ details{border-top:1px solid var(--line);padding:14px 0}summary{cursor:pointer;f
 @media(max-width:900px){.tiers{grid-template-columns:1fr}.tier .for{min-height:0}}
 @media(max-width:700px){#theme{order:0}.brand{flex:1 0 60%}}
 @media(max-width:560px){.lead{font-size:19px}body{font-size:17px}header a{font-size:15px}.me{flex-direction:column;align-items:flex-start;padding:22px}.me img{width:120px;height:120px}}
+.hero{text-align:center}.hero h1{margin-left:auto;margin-right:auto}.hero .go{justify-content:center}.center{text-align:center}
+main img.portrait{width:auto;max-width:100%;max-height:640px;margin:26px auto;border:1px solid var(--line)}
+.three + .pillar,h3 + .three{margin-top:12px}
+.three.two div{flex-basis:330px}
